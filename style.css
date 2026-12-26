@@ -161,6 +161,7 @@ nav a {
 .second-p {
   border: 4px solid black;
   border-radius: 20px;
+  margin-bottom: 8px;
 }
 
 .second-p h3 {
